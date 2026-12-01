@@ -29,6 +29,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_WEBHOOK_URL2: ${{ secrets.DISCORD_WEBHOOK_URL2 }}
+          DISCORD_WEBHOOK_URL3: ${{ secrets.DISCORD_WEBHOOK_URL3 }}
         run: python main.py
 
       - name: Commit history
